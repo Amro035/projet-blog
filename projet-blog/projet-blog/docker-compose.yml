@@ -33,16 +33,13 @@ services:
     depends_on:
       db:
         condition: service_healthy
-
-  # 3. Application Angular (Frontend)
+# 3. Application React.js (Frontend)
   frontend:
     build:
-      context: ./blog-frontend-angular
+      context: ./blog-frontend-react
       dockerfile: Dockerfile
     ports:
-      - "4200:80"
+      - "3000:80"   # React servira sur le port 3000 pour l'extérieur
     depends_on:
       - backend
-
-volumes:
-  db-data:
+  
