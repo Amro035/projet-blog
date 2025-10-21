@@ -1,0 +1,11 @@
+# Ignorer fichiers systèmes et personnels
+*.swp
+*.bak
+*.tmp
+*.log
+*.qcow2
+.cache/
+.bash_history
+.bashrc
+.ssh/
+exo-libvirt/
